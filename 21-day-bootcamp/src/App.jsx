@@ -1,14 +1,15 @@
-import { NavLink, Route, Routes } from 'react-router-dom'
-import './App.css'
-import { BOOTCAMP_NAME } from './data/bootcampData'
-import Home from './pages/Home'
-import Curriculum from './pages/Curriculum'
-import DayDetail from './pages/DayDetail'
-import Instructor from './pages/Instructor'
-import Pricing from './pages/Pricing'
-import Faq from './pages/Faq'
-import Contact from './pages/Contact'
-import Dashboard from './pages/Dashboard'
+import { NavLink, Route, Routes } from "react-router-dom";
+import "./App.css";
+import { BOOTCAMP_NAME } from "./data/bootcampData";
+import logoImage from "./assets/Logo.jpg";
+import Home from "./pages/Home";
+import Curriculum from "./pages/Curriculum";
+import DayDetail from "./pages/DayDetail";
+import Instructor from "./pages/Instructor";
+import Pricing from "./pages/Pricing";
+import Faq from "./pages/Faq";
+import Contact from "./pages/Contact";
+import Dashboard from "./pages/Dashboard";
 
 function App() {
   return (
@@ -16,7 +17,11 @@ function App() {
       <header className="top-nav">
         <div className="container nav-content">
           <div className="brand">
-            <span className="brand-mark">21</span>
+            <img
+              src={logoImage}
+              alt="21 Day Bootcamp Logo"
+              className="brand-logo"
+            />
             <div className="brand-text">
               <span className="brand-name">{BOOTCAMP_NAME}</span>
               <span className="brand-subtitle">Job Readiness Bootcamp</span>
@@ -51,15 +56,17 @@ function App() {
 
       <footer className="site-footer">
         <div className="container footer-content">
-          <p>© {new Date().getFullYear()} {BOOTCAMP_NAME}. All rights reserved.</p>
+          <p>
+            © {new Date().getFullYear()} {BOOTCAMP_NAME}. All rights reserved.
+          </p>
           <p className="footer-note">
-            This platform is the central home for daily materials, exercises, reflections, and
-            progress tracking.
+            This platform is the central home for daily materials, exercises,
+            reflections, and progress tracking.
           </p>
         </div>
       </footer>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
